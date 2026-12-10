@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Brew | Brew your coffee. Find your focus.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="logo"><i class="fa-solid fa-mug-hot"></i> Study Brew</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#spaces">Study Spaces</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="hero-badge">Café · Library · Study Space</span>
+        <h1>Brew your coffee.<br><span>Find your focus.</span></h1>
+        <p>A warm corner for students and dreamers. Great coffee, quiet desks, and plants all around.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+          <a href="#spaces" class="btn btn-secondary">Find a Study Spot</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="split-img"><img src="images/about.jpg" alt="Cozy corner of Study Brew café"></div>
+        <div>
+          <h2 class="section-title">A café that wants you to stay</h2>
+          <p>Study Brew started with a simple problem: students need a place that is quiet enough to think and warm enough to want to be there. So we built one.</p>
+          <p>Every table has a power outlet, the Wi-Fi is fast, and nobody will rush you. Refill your cup, open your notes, and take your time.</p>
+          <ul class="facts">
+            <li><i class="fa-solid fa-wifi"></i> Free fast Wi-Fi</li>
+            <li><i class="fa-solid fa-plug"></i> Outlets at every desk</li>
+            <li><i class="fa-solid fa-seedling"></i> Plants everywhere</li>
+            <li><i class="fa-solid fa-book-open"></i> Shared bookshelf</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section alt" id="menu">
+      <div class="container">
+        <h2 class="section-title center">Coffee &amp; Menu</h2>
+        <p class="section-sub">Made to order, from first-cup-of-the-day to the late-night revision push.</p>
+        <div class="tabs" id="menu-tabs">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="coffee">Coffee</button>
+          <button class="tab" data-filter="tea">Tea &amp; Others</button>
+          <button class="tab" data-filter="bites">Bites</button>
+        </div>
+        <div class="grid menu-grid" id="menu-grid">
+          <article class="card menu-item" data-cat="coffee"><i class="fa-solid fa-mug-saucer"></i><h3>Espresso</h3><p>Rich, short and strong.</p><span class="price">$2.50</span></article>
+          <article class="card menu-item" data-cat="coffee"><i class="fa-solid fa-mug-hot"></i><h3>Caramel Latte</h3><p>Steamed milk with a caramel swirl.</p><span class="price">$4.20</span></article>
+          <article class="card menu-item" data-cat="coffee"><i class="fa-solid fa-glass-water"></i><h3>Iced Cold Brew</h3><p>Steeped for 18 hours, served over ice.</p><span class="price">$4.50</span></article>
+          <article class="card menu-item" data-cat="coffee"><i class="fa-solid fa-mug-saucer"></i><h3>Cappuccino</h3><p>Equal parts espresso, milk and foam.</p><span class="price">$3.80</span></article>
+          <article class="card menu-item" data-cat="tea"><i class="fa-solid fa-leaf"></i><h3>Matcha Latte</h3><p>Ceremonial matcha with oat milk.</p><span class="price">$4.60</span></article>
+          <article class="card menu-item" data-cat="tea"><i class="fa-solid fa-mug-hot"></i><h3>Hot Chocolate</h3><p>Dark chocolate, whipped cream on top.</p><span class="price">$3.90</span></article>
+          <article class="card menu-item" data-cat="bites"><i class="fa-solid fa-cookie-bite"></i><h3>Butter Croissant</h3><p>Baked fresh every morning.</p><span class="price">$3.00</span></article>
+          <article class="card menu-item" data-cat="bites"><i class="fa-solid fa-cake-candles"></i><h3>Banana Bread</h3><p>Warm slice with a little salted butter.</p><span class="price">$3.50</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDY SPACES -->
+    <section class="section" id="spaces">
+      <div class="container">
+        <h2 class="section-title center">Study Spaces</h2>
+        <p class="section-sub">Pick the kind of focus you need today.</p>
+        <div class="grid spaces-grid">
+          <article class="card space"><div class="space-icon"><i class="fa-solid fa-volume-xmark"></i></div><h3>Silent Zone</h3><p>No talking, no calls. Individual desks with lamps, perfect for exams and deep work.</p><span class="tag">12 seats</span></article>
+          <article class="card space"><div class="space-icon"><i class="fa-solid fa-users"></i></div><h3>Group Tables</h3><p>Big tables and a whiteboard for projects, presentations and study groups.</p><span class="tag">8 tables</span></article>
+          <article class="card space"><div class="space-icon"><i class="fa-solid fa-couch"></i></div><h3>Cozy Corner</h3><p>Armchairs by the bookshelf and the window. Ideal for reading and light revision.</p><span class="tag">6 seats</span></article>
+        </div>
+        <div class="split space-feature">
+          <div class="split-img"><img src="images/study-space.jpg" alt="Study desks with warm lamps"></div>
+          <div>
+            <h3>Reserve a desk</h3>
+            <p>Busy during exam season? Book a seat in advance so your favorite spot is waiting for you.</p>
+            <a href="#contact" class="btn btn-primary">Reserve a Seat</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section class="section alt" id="membership">
+      <div class="container">
+        <h2 class="section-title center">Membership</h2>
+        <p class="section-sub">Study here every day? A membership pays for itself.</p>
+        <div class="grid plans">
+          <article class="card plan">
+            <h3>Day Pass</h3><p class="plan-price">$6<small>/day</small></p>
+            <ul><li><i class="fa-solid fa-check"></i> Any open desk</li><li><i class="fa-solid fa-check"></i> Free Wi-Fi</li><li><i class="fa-solid fa-check"></i> 1 free filter coffee</li></ul>
+            <a href="#contact" class="btn btn-outline">Choose Day Pass</a>
+          </article>
+          <article class="card plan featured">
+            <span class="ribbon">Most popular</span>
+            <h3>Student Monthly</h3><p class="plan-price">$39<small>/month</small></p>
+            <ul><li><i class="fa-solid fa-check"></i> Unlimited access</li><li><i class="fa-solid fa-check"></i> 2 drinks every day</li><li><i class="fa-solid fa-check"></i> Seat reservations</li><li><i class="fa-solid fa-check"></i> 10% off bites</li></ul>
+            <a href="#contact" class="btn btn-primary">Choose Monthly</a>
+          </article>
+          <article class="card plan">
+            <h3>Semester</h3><p class="plan-price">$129<small>/4 months</small></p>
+            <ul><li><i class="fa-solid fa-check"></i> Everything in Monthly</li><li><i class="fa-solid fa-check"></i> Your own locker</li><li><i class="fa-solid fa-check"></i> Free group room hours</li></ul>
+            <a href="#contact" class="btn btn-outline">Choose Semester</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2 class="section-title center">Gallery</h2>
+        <p class="section-sub">A peek inside. Click a photo to enlarge it.</p>
+        <div class="masonry" id="masonry">
+          <img src="images/gallery/p1.jpg" alt="Latte art on a wooden table">
+          <img src="images/gallery/p2.jpg" alt="Bookshelf with plants">
+          <img src="images/gallery/p3.jpg" alt="Study desk with a lamp">
+          <img src="images/gallery/p4.jpg" alt="Fresh pastries">
+          <img src="images/gallery/p5.jpg" alt="Window seat">
+          <img src="images/gallery/p6.jpg" alt="Coffee beans">
+        </div>
+      </div>
+    </section>
+    <div class="lightbox" id="lightbox"><button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button><img src="" alt=""></div>
+
+    <!-- TESTIMONIALS -->
+    <section class="section alt" id="testimonials">
+      <div class="container">
+        <h2 class="section-title center">What students say</h2>
+        <div class="slider" id="slider">
+          <div class="slide active"><p>“I passed my finals thanks to the Silent Zone. The caramel latte didn't hurt either.”</p><strong>Sara M.</strong><span>Engineering student</span></div>
+          <div class="slide"><p>“Our group project finally got done here. The big tables and whiteboard are a lifesaver.”</p><strong>Daniel K.</strong><span>Business student</span></div>
+          <div class="slide"><p>“It feels like studying at a friend's living room. I'm here almost every day.”</p><strong>Meron T.</strong><span>Medical student</span></div>
+          <div class="slider-controls">
+            <button id="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="dots" id="dots"></div>
+            <button id="next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container split">
+        <div>
+          <h2 class="section-title">Come say hi</h2>
+          <p>Questions, seat reservations or membership requests? Send us a message.</p>
+          <ul class="contact-info">
+            <li><i class="fa-solid fa-location-dot"></i> 123 University Road, Your City</li>
+            <li><i class="fa-solid fa-phone"></i> +000 000 000 000</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@studybrew.com</li>
+            <li><i class="fa-solid fa-clock"></i> Mon–Sat 7:00–22:00 · Sun 9:00–20:00</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="How can we help?"></textarea>
+          <p class="form-msg" id="form-msg" role="alert"></p>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><i class="fa-solid fa-mug-hot"></i> Study Brew · Brew your coffee. Find your focus.</p>
+    <div class="socials">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+    </div>
+    <small>&copy; <span id="year"></span> Study Brew. University portfolio project.</small>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
